@@ -1,1 +1,1 @@
-# alpaca_zero_dep_diag_iex
+Run button auto-installs httpx and executes the diagnostic.
